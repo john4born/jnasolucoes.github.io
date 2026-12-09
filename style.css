@@ -317,3 +317,47 @@ h1 { font-size: 56px; font-weight: 900; line-height: 1.05; letter-spacing: -2px;
 .ti-footer, .ti-base-link {
     display: none !important;
 }
+
+/* ===== JNA BACKUPCARE (seção na home + página de serviço) ===== */
+.bc-meter { background: rgba(255,255,255,0.05); border-radius: 12px; padding: 14px 16px; margin-bottom: 10px; }
+.bc-meter-top { display: flex; justify-content: space-between; gap: 12px; font-size: 0.82rem; color: #CBD5E1; margin-bottom: 8px; }
+.bc-bar { height: 8px; border-radius: 99px; background: rgba(255,255,255,0.1); overflow: hidden; }
+.bc-bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--primary), #5B9BFF); border-radius: 99px; }
+.nc-dot.local { background: #5B9BFF; box-shadow: 0 0 0 4px rgba(91,155,255,0.2); }
+.bc-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.bc-tags span { font-size: 0.75rem; font-weight: 700; color: #D1E4FF; background: rgba(0,102,255,0.18); border-radius: 50px; padding: 5px 12px; }
+@media (min-width: 901px) {
+    .bc-section .nc-grid { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
+    .bc-section .nc-panel { order: -1; }
+}
+
+/* ===== ARTIGOS DO BLOG (prefixo art-) ===== */
+.art-wrap { max-width: 780px; margin: 0 auto; font-size: 1.06rem; line-height: 1.75; color: var(--text-main); }
+.art-crumb { font-size: 0.9rem; color: #64748B; margin-bottom: 22px; }
+.art-crumb a { color: var(--primary); text-decoration: none; }
+.art-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.art-tags span { font-size: 0.75rem; font-weight: 700; color: var(--primary); background: #E6F0FF; padding: 4px 10px; border-radius: 50px; }
+.art-wrap h1 { font-size: 2.5rem; line-height: 1.15; letter-spacing: -1px; color: var(--dark-blue); margin-bottom: 14px; font-weight: 900; }
+.art-meta { font-size: 0.9rem; color: #64748B; margin-bottom: 28px; }
+.art-wrap h2 { font-size: 1.65rem; line-height: 1.25; color: var(--dark-blue); margin: 44px 0 14px; font-weight: 800; }
+.art-wrap h3 { font-size: 1.2rem; color: var(--dark-blue); margin: 28px 0 8px; font-weight: 700; }
+.art-wrap p { margin-bottom: 18px; }
+.art-wrap ul { padding-left: 22px; margin-bottom: 20px; }
+.art-wrap li { margin-bottom: 8px; }
+.art-lead { font-size: 1.18rem; color: #1E293B; }
+.art-box { background: #F1F5F9; border-left: 4px solid var(--primary); border-radius: 10px; padding: 18px 20px; margin: 24px 0; }
+.art-box p:last-child { margin-bottom: 0; }
+.art-table { overflow-x: auto; margin: 20px 0 26px; }
+.art-table table { width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 520px; }
+.art-table th { background: var(--dark-blue); color: #fff; text-align: left; padding: 12px; }
+.art-table td { padding: 12px; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
+.art-table tr:nth-child(even) td { background: #F8FAFC; }
+.art-final { background: var(--dark-blue); color: #E2E8F0; border-radius: 18px; padding: 30px 26px; margin-top: 40px; }
+.art-final h2 { color: #fff; margin-top: 0; }
+.art-final small { display: block; color: #94A3B8; font-size: 0.88rem; margin-top: 10px; }
+.art-share { display: flex; gap: 12px; flex-wrap: wrap; margin: 30px 0 10px; font-size: 0.95rem; }
+.art-share a, .art-back { color: var(--primary); font-weight: 700; text-decoration: none; }
+@media (max-width: 600px) {
+    .art-wrap h1 { font-size: 1.85rem; }
+    .art-wrap h2 { font-size: 1.35rem; }
+}
